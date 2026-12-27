@@ -113,7 +113,7 @@ car-price-prediction/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/mmihai33-netizen/car_price_prediction.git
 ```
 
 Install the required libraries:
